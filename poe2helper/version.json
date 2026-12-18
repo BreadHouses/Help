@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.5",
-    "url":  "https://breadhouses.github.io/Help/poe2helper/PoE2Helper-1.5.5.zip",
-    "sha256":  "ee9a76557dfd9aa89ae6359a81f9e17cf28f77bfdd4f9e962997182ac4ee51ad",
-    "size":  94398468,
-    "notes":  "막마다 뜨던 \u0027챙길 것\u0027 표시를 뺐어요 (더 가볍게)\n거래소 시세 찾기(F2 두 번): 찾는 중·검색 조건이 안 사라지고, 창은 우클릭하면 닫혀요",
-    "publishedAt":  "2026-12-18T14:54:52.2477119Z"
+    "version":  "1.5.6",
+    "url":  "https://breadhouses.github.io/Help/poe2helper/PoE2Helper-1.5.6.zip",
+    "sha256":  "d74502763bde134f2a285cefaa125c0dd5c9ec120dceee7af765be506e6efaaf",
+    "size":  94394003,
+    "notes":  "설정이 안 열리던 문제를 고쳤어요\n막마다 뜨던 \u0027챙길 것\u0027 표시를 뺐어요\n거래소 시세 찾기(F2 두 번): 찾는 중·검색 조건이 안 사라지고, 창은 우클릭하면 닫혀요",
+    "publishedAt":  "2026-12-18T16:51:46.9208342Z"
 }
